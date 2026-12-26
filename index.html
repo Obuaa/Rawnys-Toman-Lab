@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rawny’s Toman laboratuvarı</title>
+<meta name="description" content="Rawny’s Toman üyelerini laboratuvara bırak, tut, savur, kes ve tabancayla vur. Minecraft skin'li ragdoll oyunu.">
+<meta property="og:title" content="Rawny’s Toman laboratuvarı">
+<meta property="og:description" content="Üyeleri laboratuvara bırak, tut, savur, kes.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#6929CF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%236929CF'/%3E%3Crect x='4' y='2' width='8' height='6' fill='%23f6bb8e'/%3E%3Crect x='3' y='8' width='10' height='6' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+:root{--black:#000;--frame:#8a8a8a;--purple:#6929CF;--deep:#3d1a7a;--floor:#101010;--line:#4a4a4a;--text:#f1edff;--muted:#b9afd6;--rule:#2a2140;
+  --display:Impact,"Arial Narrow Bold",Haettenschweiler,sans-serif;--body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--text);font:16px/1.6 var(--body);background:radial-gradient(120% 80% at 50% 0,#2a1359 0,#0b0716 55%,#050507 100%)}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 16px 48px}
+.stage{border:8px solid var(--frame);background:var(--black)}
+.top{padding:clamp(24px,5vw,56px) clamp(20px,5vw,56px) 0}
+h1{font:400 clamp(2.6rem,8vw,5rem)/1 var(--display);margin:0 0 16px;max-width:9em}
+.lead{margin:0;max-width:32em;color:var(--muted);font-size:1.08rem}
+.cta{margin:26px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+a.play{display:inline-block;padding:14px 28px 12px;background:var(--purple);color:#fff;border:2px solid #fff;font:400 1.5rem/1 var(--display);text-decoration:none;box-shadow:0 5px 0 var(--deep)}
+a.play:active{transform:translateY(4px);box-shadow:0 1px 0 var(--deep)}
+a.home{color:#d8c8ff}
+a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.line{display:flex;align-items:flex-end;justify-content:center;gap:4px;margin:0;padding:clamp(28px,6vw,56px) 12px 0;list-style:none}
+.mem{position:relative;flex:0 0 auto;width:calc((100% - 44px)/12.5);max-width:64px}
+.mem.first{width:calc((100% - 44px)/12.5*1.5);max-width:96px}
+.mem img{display:block;width:100%;height:auto;image-rendering:pixelated;transition:transform .15s}
+.mem:hover img{transform:translateY(-8px)}
+.mem span{position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:6px;font-size:.74rem;line-height:1;color:var(--muted);white-space:nowrap}
+.floor{height:56px;border-top:3px solid var(--line);background:var(--floor)}
+h2{font:400 clamp(1.8rem,4vw,2.4rem)/1.1 var(--display);margin:44px 0 12px}
+.keys{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 40px}
+.keys>div{display:grid;grid-template-columns:minmax(120px,38%) 1fr;gap:6px 16px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--rule)}
+dt,dd{margin:0}
+dd{color:var(--muted)}
+kbd{display:inline-block;padding:2px 10px;border:2px solid var(--frame);border-bottom-width:4px;border-radius:4px;background:#14101f;color:var(--text);font:700 .92rem/1.4 var(--body)}
+footer{margin-top:44px;color:var(--muted);font-size:.82rem;max-width:46em}
+footer p{margin:0 0 6px}
+@media (max-width:700px){.mem span{display:none}.floor{height:28px}.keys>div{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.mem img{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <main>
+    <div class="stage">
+      <div class="top">
+        <h1>Rawny’s Toman laboratuvarı</h1>
+        <p class="lead">Topluluğun üyelerini siyah bir laboratuvara bırak. Tut, savur, kes, tabancayla vur. Karakterler gerçek Minecraft skin’leriyle geliyor.</p>
+        <p class="cta"><a class="play" href="oyun/">Oyunu aç</a><a class="home" href="https://www.rawnystoman.com">Rawny’s Toman ana sayfası</a></p>
+      </div>
+      <ul class="line" aria-label="Laboratuvardaki üyeler">
+      <li class="mem first"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgCAYAAAAbifjMAAAAiklEQVR4nGNkQAOZmuf/o4shg+nXDRmR+Uz4FBMDsBow7Zo+w7Rr+jj5JLvg5Svcciy4NDQ6XITzkdlEuQCfBqIMQAf1B7D7n4EBhxcYGBjggYbuHXTAiC3ep13TZ8jSIs4btEkH+KKNPi4QF6PQAGIDEKcBpIBRA6hgACO6wOAoE0cNGDWA7gYAANYMJj02LXLbAAAAAElFTkSuQmCC" alt="Rawny"><span>Rawny</span></li>
+      <li class="mem"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgCAYAAAAbifjMAAABq0lEQVR4nI1UMVLDQAxcefIA4gxx0lN6gN6ho6MMD3AVXsIjoAkfyBPocj1knDeYMEPgB6K4s313kuNoEt/NWVqtVmcRIquM4fhsmgHfBwAM5IuC/HdJ7KzZ+8fMbki+EwDTjJG5/zRj7OoMDGBXz5BlghxG8YGlSgAxAMLN/IDPeobr+Rcur+6GGQCEfFG0fJmB+9saAFCZ7TkAQGVMW64F67ceERkMIC8KTbfAhAY23mqwN8ZBtbjCqNoaVtNYDUNnBSMh34m9laJ4toLGSZLgsElBLBlTyIjcIxH0qX2A2KcUsWlKELF+OW19ihgOIrGrRpk10cP03IpISosoyNuVQ+5n18Q/79hIRkxhGU2XR2EaoFw9AgDeXjdqAeXDM9JxiuPvEenFRIpILrhcLdszn0s6ntjg8QTHvx9QN4EYYEL5tAQBWL9s1AESW+IHNwFrx4D0NgQmcuyNETfW/y7yYmAmxsHexVRtcKgGDVVKkgCs7R0FRRQJ4DuJAFmLOlS71BQxOYeB5kdiMwBA0rGvEQJAOiqf+ikA6Xj6Pp+4B9yf9jyAeCzr9g9kWJFf0BcDbwAAAABJRU5ErkJggg==" alt="0bua"><span>0bua</span></li>
+      <li class="mem"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgCAYAAAAbifjMAAADx0lEQVR4nI2UX0xbZRjGfy8rw3bRdj2njk6QKgE2NiYOZ9oxtmxglGyiF5qosBFvFqNmN4Zg8Fri4i7MNBrnFQklxmBmTNxY9EJh0BaD0WFAh/w1c105haKhTFE/L05pS9uB39XJOe/3O8/zvO/3CRnr0QMHlEfTmDEMvDU1hL4boUR3MTM/j7dmP+c/vCDp9XmZgB133wMCt+YjhOfmCEciANyKzBOencssx5L54qVnj+Nw6yCCQoESlm4a2B0OHihx80lf38YApQSt2IUohX2HTiwSpevjSzzo2ckjez2bK9i+U6et7W0Qof1MK0s3ooxMXCc0PsbUTGUWICsDheLa5CSz8wZl+3dzsX+Y52rsLC3GqKvOBmQp0ItdTE9PM3zlJKAo9bip1KPYQw56vuzfHDA5/BPGrwYiTxCLGOy7v4iL/b/xfGMVU7M3sgAC8NC+GqWAkz47717+BURw2HWufnWJgU976Pigm1jMAIFXHi/FH4yhRLj2w4jkATQca+CxY/V0B2K82liGw26n6UQT09+PcviZFzjoO4TdYef9MxX4QzEa6htoOFqfCtFqs2LdZuOgtw5/wOCjs1VEjQUufx4CFEPBAT7rPU5HVxilIB7/k7VxtACsrMRZjt9mKDiIAKfbR+lsdXNbVTP27Wu8ecpF77kQALW+OjTNCag0BVYbuq5R66tNhtPRFebhpusY4wZvdIXxBw0ABoMDRI0o8fhKWhcEUIqh4FWafRr+QBRQ9J4L4Q8ZSWizT2dKVaG5nGsCTAU+5xBP1k3Q7HXgD0TpbC0EhD3l+aBMt52tbroDS5TKKF7nICcO/Zxq49Ejh1XjLgvdgWgiHBN/4WwVxphBR9fNVNdF0eLV+WL8H77u/0YsYB6gJA2VfDrd/mMSlvCJUmLWS1qIbU8VcOTpQlq8WuLPewHF1jwL+VssgNB5yrTV4tPZU7GFt14vSoWoENOrCCAYYwYg/PXvalLN2MTqWiVpLk2Ao7SF1VXF7mqDWN87vHx+MU22ud7rWwSEyuoXsbs1/l4VoId19xtASUmJSuWgSCoEBMXs7NzGd6JKbFDrFKwHbQjIRKWsqJxVdwDkLs61si4UgURHMt7lkH9HBbsqyvHcV4x5Q0JFWTmeouKcyrIALqdG/l0FaclDgbUABdzr1De3gII/FpYQUWzNL0Ch+D0aWzuwmwMEiMeX17VsOR43P+SIIcccCE7dic1qTZxkQdM1bNZt2btzWhBYmF9MzKKpecGIJkbhfwySoCgsduN0bU94FpwuJzabLWcj/wNgBV2OU3uqSwAAAABJRU5ErkJggg==" alt="Ripo"><span>Ripo</span></li>
+      <li class="mem"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgCAYAAAAbifjMAAACy0lEQVR4nI2VvWtTYRTGf6e5N7apVoe0iVBFCgqif0Whi+AfIJg4KDg4OwlSXQRxcNDJIlIKOjjp4BDaDg520o4tQgMmgX5EyEebNF89Du99773JTW3f4ea9b87znHOec857hYGVrx2qInx7/5ze9buMO3DWhb2fS9y6/5SZc2ckbD8ySHDp8xpXvv/g4fk5xh3482GBX3vKoxsXufzl1aB5lCCWgmcfvxKbgkYXPt18wIuJVeYX88SmLpxM0NuF+Tu36e3CwdoSb+7N0NutMJ+dobdTiRBEVm67pUeqeqSque2W5nZaqt7729dPdNBehhGo/UOAPogylx7twziDBBas1sz7FQWViL+oBmFAH3EUG5jntlsKiiIevn+PeLloOByYS4/KiE8jwt8ufvLlbsiHgmpIEBU/Usc6KXeVYkMgAUkHSk2QMRuNpTLAZCzIyQHY60KpKazU41BTsukOyzUXqRng7ESH6TEoNGE6AeUuJB0NRYCyUot7+cLijrf3SrJcjSM1JZPqkIyBiFLuhFOILPWkCPLOpNpMOsJ6zQhsNegrYybVJpNuA0Im1fbPsuk2SVdYr5teEAnK7ABMugaQdI3iFqxeSqUGFJsGZHtJJaRBuaskXUwZFZKuUTybblNqiF96E7bpB5FQFYoHAgnDWGwACaN4qJU8z9rXA4GIAsWG+P1XbAZzJCHHFqj+w4oY6tIwe988iKmNTyoRc7Ne/m55TWtM7d4aPr56wjjbcEWCJETl2GmMjPNCQUPG4pdyoQCikQtpyH3gBfuuaAkBD7hQioYRObm2eqiiQtSXMd6cPeG7kK/so0C+Wg/OqnXy1XposP+XggZgEWWrWvdrnq/sn4JAwC1sALBV2fcuWDFnQyoRIXALG323uXnXIVf8cRFgujLuRQGCW9hEFNzi5ukIbL/6ADuKQ1KIdqJIoLZXf/NRGVZY+AfOfTndSYfiygAAAABJRU5ErkJggg==" alt="Blux"><span>Blux</span></li>
+      <li class="mem"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgCAYAAAAbifjMAAACoUlEQVR4nI2Vv09TURTHP6chGgerHYqBihsFEowL4IoKS/0TGCxxgtbERt26CZuKiY0MxtjFv0BTBlEGJsRFY1L6umkbAwz8GjAux+G+d3tf+yjcpH2v597zvef7vd97KrSNQv+YKgKioCDAvd1L5CtFErUtPuTnxF0fawfQ4NtJflApsj412b40GgBgbu09S41NFLjw8zVvrvVFJgP0dEQElm/N2J/Ho/Om/E9rZ6xAw2Dl5AGlzAJ7Q8Ohqa4UXjQ3TbafcePfKutTk0jE2k4KJpWl5gYAXq2O59W4/+sPibNVIBRS4zQaTQqpCZZvz3A8mgM0koIUUmPa2lfRNg1QYXYnTq5SJFGvdlag+FTVwQmGwuxOnPxKkYRXDULutNHA3wjxs5caXwHl+/lpcitF3g70oQP9PFn9gvgORUxeTBxUVTOpYiLl3kNKmacMDqUR61EJVSkP+8dUnIBlIsKL3xvUvDqPVz9j1khISgFiiOBvbHiYbJ43NlBgKD3Is6k77A2O+EmGqKjZLCYoIj57CR+UW1nC2/LJquUsYn2goUcwCldv8uPctAvpVGkeMQuqrSAKj1IToMq73gP+Xp93pbYuVxWjgfm4BbQ8kfX7gQWXQImAgiph+4XZlJMHvMossJceceas6sQ0gLIahu9cNmhnXtXCihopFOh52fwWyiikxm05GgIzHviYm+/eE02m2J4YHJ22wXUBUCwthXLyiFJmkf30cAc9OKmhqO3NtI7HvTXdAKwfzG7Z7Tj5SpHLXjWSROf/guPf7PZFcwL1qqPHKQDieL185YjS3bAHTgXwOwvmEJVy8tC09fSIbTjdAUxHCYzWihHt2AgNAPHlEiG7G/eduBW+3ydTcF8DCovsp0c4o4ht76L+HYn24n//iRFzNLIWRwAAAABJRU5ErkJggg==" alt="Res"><span>Res</span></li>
+      <li class="mem"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgCAYAAAAbifjMAAAC4UlEQVR4nI1VMWjbQBR9NiJ3xorOEEU3CAyVU0jWUuhYumQrFErBQ7t1NGnHZO7gudAxtEOXQJdAtgzp2qlrh4YUCinIMcUn2+jOBK6DcpeT5CT9IHSc7v97///3nxqomO8HmrEOXtERAGD4VGLviGJfMADAeJw23PPNagAehXY93PGwd0TxWUaQMq8eBQA0qhtx3NXP6Qjvt2Vp/80xxcd0BbNZVvMpWS9JtO8HerdHtX4LvdujOo67Ogy5juOuvhNBGHI9m02XBl9bC3F+/rvk41UPsaANQgiUUvi2mQIAHv/qghIPUl3Wgi5FwIK2PayUst+kzGs1qHWBEIJ0NK7tsaANxjo1BF4cd7UQE/AotI4DvsBw5y++f5rhy5RiuCmB+wDu+Vh/x7WUuQ3WMJBFNod5S5ljwBf4kK7AkGpfMLipmZo0ekmizc2MdSDExMKb9jOsHgSFA22BEAIhJqV1Mx2NQWnLQhrwBQZ8gWk/w8ZJgmk/A6UtAIAQEzDWASEElBQN9Ax1DbQXqxIPHgJ7XylOt86wcZLg4tkZ1g95ieZSXYJH4XUKPAohsjleMwEAGD6RWD0ILBLX0aQhZV4UkRBSgqiUgpQ5pv0M64ccLGgX37O5hS+yedGFOO5qlywsaOPR4k+t3wBwLJnlhSl2Iwyv++p2wFTavc0gMalQ4qHpzrnphslPKVVj5enWmU1XZHM0eRSC0haEmMDUghACxjqWvuZmqS6Bbb8gHetAyrw8C0JMQIlnHxeu2/ub1AlAoUi+H1gR2e1RKzDLBKU2jWawKPHAgjaGO97VcHlWaG813w+07wdWwlwEvh/cLWm9JNFV5TGTp5S6W9aNKaUKDlxxw+XIrQhcYhlzuV+VtKWi6qIopUJbmM2y0l4tgBkYpZRVIHeYqra0Bm6+hs6GTFWrISCEQMp8Kdtcdt6IQCkFHoV2BozAAPi/H4tLFkpbuHiZAj+BjR8JRDav8eAf/FKEgpptjQ8AAAAASUVORK5CYII=" alt="Tay"><span>Tay</span></li>
+      <li class="mem"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgCAYAAAAbifjMAAACSElEQVR4nJ2VT2sTQRjGn6ydsgUjobAGQfRmDoKkmJNetN3NxUPFojReS7+BqB9AQhHxIlQqCOKhFSQnFcom5hKClxzWP7HEwxZKIWynhkACSVxxPMSZbGd3u4kPLGTmnec377ybeTcGScblOeYdO7SFHweOGPf7/Zg3PiUDHNpCUpv1GcPkAwBApb4TaeSKyROqqrKghVzyEZSwhXT1lNc0WQYXTieHdegNjV++7/CYLwMf4NK586y62MPJG9PofviFR7E7+EkPcEKdwYtXr8EYiwYktVkAozcyd/UKfrM/AICnz54fBcjvnRsBgIO8MFmK1yCbN94WjsSCNlL4Yq+R73Tz2nWkjCwc2kLKyAqTtbsHh7ZwOBgMAYl0JvAI3AQA1ffvAADNblfMua4Lpb7fFDvLoPW1PBpFU4Cs3T0AACEEh4MBCCGYunj2jDA0iqY4AoeljKzYHQDu3lrENCGjIvJ0ucGhLdT3m8K0vpb3FU8hZPSkjCzaVs1XwCARz84C1iiaYpBIZ8BrMq4Ub6V5JhMB2lYNiXRGmF3XDV0cFFOAYfVlff72NfC3LN9lerO1Je5G718fmFFVEV/O5cZrKONqIkChVP5/QKFUxpI+Hw14+eRxIKBt1ZB/8NA372vr8oXiWrl3HwCwnMsdn8GSPh941jD5AIVSGW2rFnqUSAD/Z25um7CqFVjVChZ0HQu6jk8fi9FESim7vbLKKKXMtm1m2zajlIpHXh/Y1oFRUwWAeDwu4pqmHf915v1gc9tEp9OJzPgvt/EGHteXD5MAAAAASUVORK5CYII=" alt="Wasp"><span>Wasp</span></li>
+      <li class="mem"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgCAYAAAAbifjMAAADTElEQVR4nI2VX2scVRjGf2+ThWIC2WQnOGu2COIfSDa4UhVCKS3Ye0k+gQj6GRQEQWiR9htUsN4IetNceCkK7YWFViFUN1CDeNHszqzJZjehCU1mdh8v5szsZmeJHnYZ5sx7nvd5nvO+5xgjY2HhJUlgZgjo9/pMTBjCMEGj2bDh+HOjAJcuXaYZBDQaTYrFIleuXKbRaBIdnzBTnBkNzwPU63+AwPNKmIRkeN48O7s7LFeXcwA2OlEu+5qYKIAJE8hFGRDFMWEQni3h+DiiF0c0njaI4h69uMf20wZR1OPk+CTHYNzQysqKMFP73h3t3rujcrns5hJCZ0rATM8e3eX5YYfz00UQPD/scn56lumLq7k1OYDDX9clBGYgOUyQDENMvb2WB/jA97Ufx8leI2YKBdZu3+bG9et097vcvHmLux9/RDeKAZgtFBDimyC0yUx49jRAXKhUePDgF5CxsbGBYUk2MyRhZgMGSdElE++XShQLBQzx6f377O60+WptFTC6ccx6exccgKQE5tlv60JiO9jmkw+/YHZycmCPBsZ34pgvv/6cCwsVAKYurtq5NMjMkRSghKaAl8MQmTlpCa6GcAeFJKHhbTZ4MwhoA6+EoXMnaSiTwDQAMAynJmHuPj4ul5k342/fd6YlKYSBbAAgSIrMTaati0RVytgJwwws+TjEwGVMu2dog/jB90lZpgzSRACT2d5LmE6FpeLcm6tKZSKGTEx71gVb+reEdvJz8uz081zmm9MI0Il6dOOYcnWZbhzx6tWrdOLIcXIa0z5hZLxr6HBxianNTa5de48XSh4GfPbd97xj8FA6tSZ3oPw1OweIR4IbP/6EGXz7+HcweJg/DpgcnajVapS8+czpn//ZoVqtZrQ3NzfPBniy9SdvYARhgGEcHOzz2uuiFQRj8o8BODo6IggDOp0OIGRzhK0W7b29rIXPBID0UnH5htL+Lwa1Wo15z8sWlF/08TzPNRDU6//hwdaTLRCEQYgMDvYPECIMW+PIjvPgkFarxV6nndTKHISt0HmQF5Grg4R6cqUNWtvANHw4neXBW4lmd/T4vo8377k7xajX62OlZKNSqWhpcUn9vtRsNtVsNtXv97W4uKTS3FyOw79fapksiKO5/AAAAABJRU5ErkJggg==" alt="Scr"><span>Scr</span></li>
+      <li class="mem"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgCAYAAAAbifjMAAADT0lEQVR4nIWVz2/bZBjHP3adxEm2uIlHklk9BKRO4hiN3QonuA4ORYVJIA7kL9gkVmlCiEsqjd2R0gMCJJgAiUqcuFLEoaoqcZkqpIppKKRd7dT5aTeJXw7Grh1v2XN63+fH9/0+r7/Pa4k5e3B3QwAs60XOzC5np10AxgOXq7Uqt7ceStF8ZR4gKPj37w7ZSxmWrxTDdRBbCDAeuDTeex+AwdMzAMpvGowGI1rff5cASNh+a0usVApipVIQ+60tcfjzl7H9fL4870ipGZ50bK7d2wYgdynHtXvbPOnYpNRM4kBp3rHf2hLRxMzlLG5/DMDEcbneuLv4EqPWb/9DH7hsrDw3JwHgDpywlWjhxHHDWKyFB5+8JcyTIc0dGalQQvQspEKJj82/+OjzDQC++vQh2/pqGBM9i823PfRyHvlZxaJn0Urp/PLnr/zR+Z1WSo/FpEKJ5o6MeTJEkms3hWIYzLoW3nEbgMbEpHtu05v1yUgpqmqF7rnNT1dfQ/Qs5IrBUrHEtN1GUQwDMR4hxhf9RZNR88iaFouLsYNQRyiGgTLrWr6jZ4UJvVkfce76G2eIFwScoQ/Qs5gBkuOgBLSjNhLnyJrGUu1lxHiE5zh+e2o+BiJ6oAT9AnSmJrvaDXJSGs+28Y7bSIUSAHLFwLNt1uw9qooOQDGtodQ36/6p9lPMkyG7O5CRUkkGtg3OkNc/vI5ezpPTXvKFdNA8oHtu05maPn/tBq6YxBgsFZcB8Jwhv329D0BV0ZMMAHZbvu6ldAblfwbT4+Pwft658wZAyEB6N2OI4PRXc69wZb2IXs5z5xuZbz9bRdOz3Lx9yP2NMebJkNMfuzwaHYUs5GARWKCwLz7w6J1a2OY4LG7uXEx/UJMYZ6m0Fj4awReIakRYu4vHWSqUkLJqTFwxnxXPT7xIUlZlqegXLPI9l4GsqgTyDmmPHWZYfuxFAJ7jJGbDX5cuZmJRC7KqxoqjILKabCEBMH18RGNisj48Cn3rQ983fXw0n54EaExM6pt1Vm/VWLP3WLP3WL1Vo75ZpzExXwwA8Oj+IXo5H+71cp6D5sGzUpNCikp73qqKzg9ue7GQimmNYlqLTWgweQC48QcowUCWM4n/X9Q8z43V/AdcvbexcsFUlgAAAABJRU5ErkJggg==" alt="Aras"><span>Aras</span></li>
+      <li class="mem"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgCAYAAAAbifjMAAADYklEQVR4nI2VUWhbZRTHf/feJI1Js7uuxrXWwXTW0iu4rmUi1Ngi6BSsfdFuL6I++OSD7lXci4jzQUTE+tKnFQQrDtdSyBBB1AWZUgJ1rs5KN0qT4AYjaZOb9PaS48P9kt7mFrMPDufc73znf/7n+873XWgZkjVFQCRrSmF6Wpz8pEjWlNXVVZGsKa3rA0OypnxxpCiSNeVU8YgUfz4gncVlkay5L4C2HwBAaUswE7vum7k6AI+8tLUnJgCQBkkAG+o7lctRKBTo7e3Ftm36+/v3xOitAC8offqtDsY/HQJg5Ooz2LZNqVQKlBwAyADfAcxsc3vpujc3s82j3x+nWCq2B9gCPlH2ha8cbvb1QchjbV2daA9gKxZzwElgFJDEU7hPXiL53HwAQBOQFeCub7KxgaeVLpbKZN45DsDbP7r7MxhV0gh+SDGZ1jRuf5kCYOLCLS5NaVxLH+Wbl4Vr6aPol1X2jA/VUGDndJ2L2u6pxWJR/lmr0j30K+v5bUrzBRCQVrmiJPfe4zJkGFJeHBMBicfjEolEmvqvc8dEpyU7wCElyx/9yfOKwd/nTwAQDocBiMfjDH54ixB4R+cfg0qf1XUuuy47wwfhj82mPxKJNEvSAYL95bFKAE/rOr89OM/qDQ9gZ2cHx3GaQDrAfS1lZBSrd+t1XhPhVDwOGth2rQlSqVRwHMcrobsl+6jPji0t8QswMnKSWCxKtVpt+lzXRV/BO/sNYMUXOAe8quuMj48DYBgahmGw8PrDbC6k2FxIUduYIDTIbhc2Ns8PNDs7y/r6OiKC4zg8O/U+4fv7PGcOr4RDvmCAZbxO/KBeZ/jMGaq1GqLriLR/0RCQr0HSSgRk8c1jAkgkEgkg7PsegPewJJTd/9iB9pn9DATkutKWZUl5cUyc/KR47jYMGizu4p1C6s4dPp76Hf2Bg/fO4IrKngd5JZkUAXHyk1JeHLuH/0LLrWyUYVmW3Dh/on0JjR7IAJ8lk/QcPkylUgHgxZngrQm1TgzideG3ySTdwMDAQNPX2dnJ2tranvXBPxPInLKfAH4CzkajgNf7rusGYvaMRt1vWJakQaLRqAiIaZrS0dHRfg/+9dmfx2L8UKsRDoUol8to2v8nB+Cib/eHe3rEMAwxTVO6urrEMIwAg/8Ai5V+boqmUG0AAAAASUVORK5CYII=" alt="Sil"><span>Sil</span></li>
+      <li class="mem"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgCAYAAAAbifjMAAAB9klEQVR4nI1Vu0pkQRA957IGBgbLgpGh+EAQ/AKF/QUDMTE3UHPzYQK/wFUwWoxWN/AD/AxjE39AhbnSx6Cr+/brOhZMz3R3PU6dquoBCpk5afL3QDPn1DupL75L/a48eDyZYOvqA2fTPYiACIACQACVfS3/f+/rz9pajDqT1DtpZvu5CJ7PVnH09ATR61IBBcLytYTIS/9eI4Klu9fIyVwEgPDz/s3/pI8oCb/u35sBK0y9JElgRZpXXeiY2dQIlERm7kKNKrB3PrEcSojOwWd2LUgEIXQwsF7R0y0KAi2eohuPQJDgb0l0ESQZkIPJZ8gr2QdFAV0SHgpVCqnG2tP3gh1SwOXDOUTjIG9TJt0znCmmEigiTqe7ngMkbAuFMVMe7MCudm5ejAMNCoxlNhZk8ElzM4RaXtkG/JgWoytnretskEodp+PJrnrnRN/faaXT0a15uLg9BABsXX9gcXMH7CVrsMIwI7KewpuNdSyvbAcHZdeVKNLzgcyL20MkKcT6JDuOJKfYIvU0ZpxkHQVAWOi6OdOYSehtjXJRO4jYzMi6bkwqB7KKaOiXL6VyQFsDkDx47a3Ngb3Ifu45pPUdBN4y4LCgsRi1kx8N62T1pYw8NvhoOLBg5Ss54qGRQtp3tuf4/2ITgWL80uibHGSvT8tPIp+or1NfHYeh0gAAAABJRU5ErkJggg==" alt="Dks"><span>Dks</span></li>
+      <li class="mem"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAgCAYAAAAbifjMAAABQklEQVR4nMWUPWrDQBCFPwXFzXZxl17pAob0bqRjpE7jypBjGNwH0rnKGVTpBAKDC7sKBOFGhhC2caMU8cj7I8s2VvADwWpm9+3M7JsJcLBUSWX+9+8fAbgbPgMQvD8Fpv/GJTgX4akbN9nstI2Lta60/vuWKqnKaFyZNnd/YwpKKQBynVEWc8t2lODr+5bFWvP5024TBK7hBbwwTbw5ZzyCD3oWwUANLf+DTn2CMhpXAGUxZ6LT2pnQ8yKIo5GlCe8ZX1VSr0VEbQjl5mOQWzfZzNJEd0rMdQb4RRPIrRKtpFdHcOhgE8zaXJxCt92YsoVdLQAGhX8g1xkx+xRCMZ4D89m7Hygp2/1ap41yNuE1kzkTJzuCOBrV/v5q+s8zUUTi9of0AqupZe8+gkOdeWgqX1/K3degSdZtE+v6KVxM8AsgDH3ooAefuAAAAABJRU5ErkJggg==" alt="Vessel"><span>Vessel</span></li>
+      </ul>
+      <div class="floor"></div>
+    </div>
+    <h2 id="k">Kontroller</h2>
+    <dl class="keys" aria-labelledby="k">
+      <div><dt><kbd>Sol menüden sürükle</kbd></dt><dd>Üyeyi ya da eşyayı laboratuvara bırak. Menüye geri götürürsen vazgeçersin.</dd></div>
+      <div><dt><kbd>Sol tık basılı tut</kbd></dt><dd>Karakteri tuttuğun yerden sallat, fırlat. Boş yere basıp üstünden geçersen de tutar.</dd></div>
+      <div><dt><kbd>Boşluk</kbd></dt><dd>Zamanı durdur. Eşyaları ve uzuvları yine de oynatabilirsin, zaman başlayınca yerine dönerler.</dd></div>
+      <div><dt><kbd>Q</kbd></dt><dd>Yavaş çekim.</dd></div>
+      <div><dt><kbd>E</kbd></dt><dd>Kesme modu. Basılı tutup çizgi çek: küçük kesik yara açar, tam geçersen parça kopar.</dd></div>
+      <div><dt><kbd>X</kbd></dt><dd>Silme modu. Seçim kutusuna en ufak değen her şey silinir.</dd></div>
+      <div><dt><kbd>R</kbd></dt><dd>Döndürme modu. Tuttuğun eşyanın yönünü çevir.</dd></div>
+      <div><dt><kbd>Sağ tık</kbd></dt><dd>Normal fare moduna dön. Tabanca tutuyorsan ateş et, mermi karakterlerin içinden geçer.</dd></div>
+      <div><dt><kbd>Sağ tık (ele)</kbd></dt><dd>Karakterin eline sağ tıkla, çıkan beyaz uzantıya silahı yaklaştır: yapışır.</dd></div>
+      <div><dt><kbd>Totem</kbd></dt><dd>Her şeyi sil, Rawny’yi yeniden doğur.</dd></div>
+    </dl>
+  </main>
+  <footer>
+    <p>© 2026 Rawny’s Toman</p>
+    <p>Resmî bir Minecraft ürünü değildir. Mojang veya Microsoft tarafından onaylanmamıştır ve onlarla bağlantılı değildir.</p>
+  </footer>
+</div>
+</body>
+</html>
